@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "book-1",
+      "description": "A collection of fantasy novels.",
+      "imageUrl": "https://images.unsplash.com/photo-1755620500895-b693799658ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxib29rcyUyMHN0YWNrfGVufDB8fHx8MTc1ODYyMzc3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "books stack"
+    },
+    {
+      "id": "clothes-1",
+      "description": "A warm winter jacket.",
+      "imageUrl": "https://images.unsplash.com/photo-1588011025378-15f4778d2558?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aW50ZXIlMjBqYWNrZXR8ZW58MHx8fHwxNzU4NjEwODc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "winter jacket"
+    },
+    {
+      "id": "gadget-1",
+      "description": "An old but working tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1628866971124-5d506bf12915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0YWJsZXQlMjBkZXZpY2V8ZW58MHx8fHwxNzU4NjIxNzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tablet device"
+    },
+    {
+      "id": "furniture-1",
+      "description": "A small wooden coffee table.",
+      "imageUrl": "https://images.unsplash.com/photo-1614348531934-c338408a46bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2ZmZWUlMjB0YWJsZXxlbnwwfHx8fDE3NTg2MDc5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee table"
+    },
+    {
+      "id": "other-1",
+      "description": "A set of kitchen utensils.",
+      "imageUrl": "https://images.unsplash.com/photo-1531156739609-b609e218df21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxraXRjaGVuJTIwdXRlbnNpbHN8ZW58MHx8fHwxNzU4NTk1OTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen utensils"
+    },
+    {
+      "id": "book-2",
+      "description": "Textbooks for computer science.",
+      "imageUrl": "https://images.unsplash.com/photo-1741190881298-4dccc80735c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21wdXRlciUyMHRleHRib29rfGVufDB8fHx8MTc1ODY4NjE3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer textbook"
+    },
+    {
+      "id": "clothes-2",
+      "description": "A pair of running shoes, size 9.",
+      "imageUrl": "https://images.unsplash.com/photo-1587587448924-b5a1db520d29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxydW5uaW5nJTIwc2hvZXN8ZW58MHx8fHwxNzU4NTgyNDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "furniture-2",
+      "description": "An ergonomic office chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1612372606404-0ab33e7187ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NTg1ODY1MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "gadget-2",
+      "description": "A pair of noise-cancelling headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1583394838336-acd977736f90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFkcGhvbmVzfGVufDB8fHx8MTc1ODU4Mjc0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    }
+  ]
+}
